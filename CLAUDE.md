@@ -42,10 +42,17 @@ Every game follows this structure inside one `.html` file:
 
 ## Git Workflow
 
-Commit and push after every meaningful change:
+**Commit and push frequently throughout all work** — after every meaningful unit of progress (feature added, bug fixed, section completed). Never batch large amounts of work into a single commit. This ensures we can always revert to a known-good state.
+
 ```bash
 git add <file>
 git commit -m "short imperative description"
 git push
 ```
+
+Commit message rules:
+- Imperative mood: "Add player shooting" not "Added player shooting"
+- Specific: describe *what* changed, not just "update file"
+- One logical change per commit
+
 Remote: `https://github.com/tramsayUT/clade_code_test`
